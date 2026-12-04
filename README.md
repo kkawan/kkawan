@@ -1,20 +1,47 @@
-# Hi, I’m Kawan Shigueo 👋
+<h1 align="center">👋Hey there</h1>
 
-**AI Analyst · Software Developer**  
-Londrina, Brazil · [LinkedIn](https://www.linkedin.com/in/kawan-shigueo-watanabe/)
+###
 
-I work on generative AI applications, with a focus on building agents that can retrieve information and use tools. My current work includes integrating models with business systems and working with AI gateways for model access and governance. I’m also studying Computer Science at UniFil.
+<p align="left">Hi, I'm Kawan, an AI Analyst and Computer Science student from Londrina, Paraná, Brazil. I work with generative AI and build AI agents that connect to business tools and data.</p>
 
-### What I work with
+###
 
-- **AI:** Azure AI Foundry, LLM agents, retrieval-augmented generation (RAG), MCP, and model evaluation.
-- **Software:** Python, TypeScript, Node.js, NestJS, React, and Next.js.
-- **Data and infrastructure:** PostgreSQL, RabbitMQ, Docker, and Azure.
+<h2 align="left">About me</h2>
 
-### Selected projects
+###
+  - 📖 I'm currently learning english
+  - 🎯 Goals: be polyglot and live in a cold place❄️
+  - <img src="https://github.com/kkawan/kkawan/assets/159156218/8b7fec9e-cca5-4eda-825d-2170c171fa0a" width="17"/> I worked and studied in Japan for about 5 years
+  - Currently working with: AI agents, RAG, and Azure AI Foundry. I also build with Python, TypeScript, React, and Node.js.
 
-| Project | What it does |
-| --- | --- |
-| [8-Puzzle Search](https://github.com/kkawan/8-puzzle-busca) | Compares BFS, DFS, and A* in Python and reports search metrics for the same puzzle. |
-| [WhatsApp Data Analysis](https://github.com/kkawan/data_analysis_whatsapp) | Turns exported conversations into charts and summaries of message activity. |
-| [TelTech](https://github.com/kkawan/anatomy-viewer) | A health hackathon prototype that uses an interactive 3D model to help people describe where they feel symptoms. Built with React, TypeScript, and Three.js. |
+###
+
+<h2 align="left">🛠️Language and tools</h2>
+
+###
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,ts,react,threejs,nextjs,tailwind,php,laravel" />
+  </a>
+</p>
+  
+</div>
+
+###
+
+<h2 align="left">👨‍💻Connect with me</h2>
+
+###
+
+<div align="left">
+  <a href="https://www.linkedin.com/in/kawan-shigueo-watanabe/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  </a>
+</div>
+
+###
+
+<h2 align="left">🔥My projects</h2>
+
+###
